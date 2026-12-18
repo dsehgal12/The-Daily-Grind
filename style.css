@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f7f3ee;
+    color: #3e2723;
+}
+
+header {
+    background-color: #4e342e;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem 1.5rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.3rem;
+}
+
+nav {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #efebe9;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #d84315;
+    color: #ffffff;
+}
+
+main {
+    max-width: 750px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background: #ffffff;
+    padding: 1.8rem;
+    margin-bottom: 1.8rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: #4e342e;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #efebe9;
+    padding-bottom: 0.4rem;
+}
+
+.mt-1 {
+    margin-top: 0.8rem;
+}
+
+.menu-list {
+    list-style: none;
+}
+
+.menu-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.65rem 0.5rem;
+    border-bottom: 1px dashed #d7ccc8;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, padding-left 0.2s ease;
+    cursor: pointer;
+}
+
+.menu-list li:hover {
+    background-color: #fbe9e7;
+    padding-left: 1rem;
+    color: #bf360c;
+}
+
+.review-box {
+    background-color: #faf6f2;
+    border-left: 4px solid #d84315;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0 6px 6px 0;
+    transition: transform 0.2s ease;
+}
+
+.review-box:hover {
+    transform: translateX(5px);
+}
+
+.review-box p {
+    font-style: italic;
+    margin-bottom: 0.4rem;
+}
+
+.review-box span {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #6d4c41;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d84315;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #bf360c;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #795548;
+    font-size: 0.9rem;
+}
